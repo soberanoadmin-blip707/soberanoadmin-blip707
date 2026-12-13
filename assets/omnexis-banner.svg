@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">OMNEXIS — Sovereign Infrastructure</title><desc id="desc">Obsidian and gold geometric pyramid with an omega symbol, representing governed and verifiable systems.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090c"/><stop offset="1" stop-color="#17191e"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".48" stop-color="#f5c040"/><stop offset="1" stop-color="#9e6713"/></linearGradient><radialGradient id="glow"><stop stop-color="#f5c040" stop-opacity=".19"/><stop offset="1" stop-color="#f5c040" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="420" fill="url(#bg)"/><circle cx="1230" cy="210" r="310" fill="url(#glow)"/>
+<g fill="none" stroke="#f5c040" stroke-opacity=".18"><path d="M0 350H1600M0 365H1600M0 380H1600"/><path d="M1000 0L1200 420M1100 0L1300 420M1200 0L1400 420M1300 0L1500 420M1400 0L1600 420"/></g>
+<g transform="translate(1180 205)" stroke="url(#gold)" stroke-width="3" fill="none"><path d="M0-145L150 120H-150Z"/><path d="M0-145V120M-150 120L75-12M150 120L-75-12" opacity=".65"/><path d="M-78 54H78" opacity=".5"/><text x="0" y="43" text-anchor="middle" fill="#f5c040" stroke="none" font-family="Georgia,serif" font-size="90">Ω</text></g>
+<g fill="url(#gold)" font-family="Arial,Helvetica,sans-serif"><text x="110" y="178" font-size="76" font-weight="700" letter-spacing="13">OMNEXIS</text><text x="115" y="225" font-size="19" letter-spacing="4" fill="#e7d7aa">SOVEREIGN INFRASTRUCTURE · GOVERNANCE · INTELLIGENCE · EXECUTION</text><text x="115" y="290" font-size="18" letter-spacing="3" fill="#f5c040">ONE ARCHITECTURE. ONE VERIFIABLE TRUTH.</text></g>
+<path d="M110 325H850" stroke="#f5c040" stroke-opacity=".65" stroke-width="2"/>
+</svg>
