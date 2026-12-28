@@ -4,9 +4,9 @@
 
 # Daniel Arcane
 
-**Independent Systems Builder · Software Architecture · Digital Governance**
+**Founder of OMNEXIS · Software Architecture · Systems Orchestration · Governance**
 
-[OMNEXIS Demonstration](https://omnexis.base44.app) · [OMNEXIS Public Architecture](docs/OMNEXIS_PUBLIC_README.md) · [Evidence Register](docs/OMNEXIS_EVIDENCE_REGISTER.md)
+[OMNEXIS Demonstration](https://omnexis.base44.app) · [Public Architecture](docs/OMNEXIS_PUBLIC_README.md) · [Evidence & Maturity Register](docs/OMNEXIS_EVIDENCE_REGISTER.md)
 
 </div>
 
@@ -14,24 +14,26 @@
 
 ## Building systems that can explain and prove what they do.
 
-I focus on software architecture, operational governance, identity and authorization boundaries, data integrity, and controlled execution.
+I am the founder of **OMNEXIS**, an evolving technology initiative focused on multi-entity systems orchestration, operational governance, automation, traceability, and verifiable execution.
 
-My main engineering project is **OMNEXIS**, an evolving architecture for multi-entity orchestration, governance, evidence management, and accountable execution.
+My work focuses on turning complex operational requirements into systems with explicit identities, authorization boundaries, controlled state transitions, persistent records, and reviewable evidence.
 
 > **Evidence over claims. Verification before trust.**
 
-## OMNEXIS architecture
+## OMNEXIS
 
-| Domain | Responsibility |
+OMNEXIS is designed as a modular architecture for coordinating operational domains under explicit governance and verification controls.
+
+| Domain | Architectural responsibility |
 |---|---|
 | **CUMBRE** | Supreme governance plane and policy authority |
-| **OMNEXIS CORE** | Sovereign orchestration engine |
+| **OMNEXIS CORE** | Systems orchestration engine |
 | **ARKHEO** | Architectural coordination |
 | **REALITY LEDGER** | Persistent operational evidence and integrity |
-| **VERITAS MATRIX** | Independent verification and blocking authority |
-| **TREASURY** | Financial controls and authorization |
+| **VERITAS MATRIX** | Verification controls and blocking authority |
+| **TREASURY** | Financial workflows, controls, and authorization |
 | **EXECUTION GATE** | Controlled execution boundaries |
-| **IDENTITY CORE** | Identity, keys, and trust |
+| **IDENTITY CORE** | Identity, roles, and trust management |
 | **EXTERNAL AUDIT** | Independent, read-only audit capabilities |
 
 ### Operating cycle
@@ -41,18 +43,18 @@ My main engineering project is **OMNEXIS**, an evolving architecture for multi-e
 ### Engineering principles
 
 - Fail-closed authorization and explicit state transitions.
-- Append-only evidence and traceable history.
+- Traceable records and preservation of relevant history.
 - Cryptographic integrity where applicable.
-- Independent verification before a VERIFIED claim.
+- Independent, reproducible verification before a VERIFIED claim.
 - Human approval for sensitive financial actions.
 - Discrepancies trigger containment or HALT, not blind retries.
 
-## Current engineering focus
+## Engineering focus
 
 - PostgreSQL persistence and atomic ledger operations.
 - Canonical serialization and SHA-256 integrity.
-- Registry identity, key lifecycle, and trust admission.
-- Multi-tenant authorization and isolation.
+- Identity, authorization, and multi-tenant isolation.
+- Workflow orchestration and systems integration.
 - Concurrency, restart continuity, and end-to-end testing.
 - Treasury safeguards and independent audit workflows.
 
@@ -66,30 +68,32 @@ The objective is to make purchasing decisions traceable and connect approvals, i
 
 ## Maturity and verification
 
-**Overall classification: Research & Development / Pre-production.**
+**Current public classification: Research & Development / Pre-production.**
 
-The architecture, implementation, execution, testing, verification, deployment, and operational status are treated as separate states. Core implementation repositories remain private. This public profile does not claim that the complete platform is production-ready or independently verified.
+Architecture, implementation, execution, testing, verification, deployment, and operational status are separate states. The core implementation repository is private; this public profile repository presents the project, its architecture, and its evidence policy. It is not a claim that the complete platform is open source, production-ready, or independently verified.
 
 | State | Meaning |
 |---|---|
-| DESIGNED | Architecture or specification exists |
-| IMPLEMENTED | Code or component exists |
-| EXECUTED | Operation has been run |
-| TESTED | Defined tests have been performed |
-| VERIFIED | Reproducible evidence independently supports the result |
-| DEPLOYED | Deployment has been confirmed |
-| ACTIVE | Operational status has been confirmed |
+| **DESIGNED** | Architecture or specification exists |
+| **IMPLEMENTED** | Code or component exists |
+| **EXECUTED** | Operation has been run |
+| **TESTED** | Defined tests have been performed |
+| **VERIFIED** | Reproducible evidence independently supports the result |
+| **DEPLOYED** | Deployment has been confirmed |
+| **ACTIVE** | Operational status has been confirmed |
 
-See the [public evidence and maturity register](docs/OMNEXIS_EVIDENCE_REGISTER.md).
+See the [public evidence and maturity register](docs/OMNEXIS_EVIDENCE_REGISTER.md) for disclosure boundaries and required proof.
 
 ## Technology areas
 
 `Python` · `TypeScript` · `PostgreSQL` · `REST APIs` · `Cryptographic Integrity` · `Cloud Infrastructure` · `Automated Testing` · `Access Control`
 
-## Links
+## Project links
 
-- **OMNEXIS demonstration:** https://omnexis.base44.app
-- **GitHub:** https://github.com/soberanoadmin-blip707
+- **Demonstration:** https://omnexis.base44.app
+- **Public architecture:** [OMNEXIS Public Architecture](docs/OMNEXIS_PUBLIC_README.md)
+- **Evidence register:** [OMNEXIS Evidence Register](docs/OMNEXIS_EVIDENCE_REGISTER.md)
+- **GitHub profile:** https://github.com/soberanoadmin-blip707
 
 ---
 
