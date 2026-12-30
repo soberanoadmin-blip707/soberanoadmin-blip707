@@ -1,0 +1,33 @@
+{
+  "schema": "omnexis.brand-assets.v1",
+  "brand": "OMNEXIS",
+  "version": "1.0.0",
+  "status": "proposed_pending_review",
+  "source_of_truth": "assets/brand/v1/",
+  "primary_symbol": "omnexis-mark.svg",
+  "primary_lockup": "omnexis-wordmark.svg",
+  "monochrome_symbol": "omnexis-mark-mono.svg",
+  "legacy_assets_preserved": [
+    "assets/omnexis-banner.svg"
+  ],
+  "palette": {
+    "obsidian": "#08090C",
+    "obsidian_elevated": "#17191E",
+    "architectural_gold": "#F5C040",
+    "gold_highlight": "#FFF0A6",
+    "gold_shadow": "#B77A19",
+    "warm_silver": "#D8CBA8"
+  },
+  "principles": [
+    "symbol_without_wordmark_must_remain_recognizable",
+    "preserve_geometry_and_aspect_ratio",
+    "no unverified claims of institutional or legal authority",
+    "one_color_reproduction_must_remain_legible",
+    "legacy_assets_are_not_overwritten"
+  ],
+  "files": [
+    "omnexis-mark.svg",
+    "omnexis-wordmark.svg",
+    "omnexis-mark-mono.svg"
+  ]
+}
