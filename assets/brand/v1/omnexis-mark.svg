@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">OMNEXIS symbol</title>
+  <desc id="desc">A geometric pyramid enclosing an omega-shaped core, drawn in architectural gold.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0A6"/>
+      <stop offset=".52" stop-color="#F5C040"/>
+      <stop offset="1" stop-color="#B77A19"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M256 42 455 414H57Z" stroke-width="13"/>
+    <path d="M256 42v372M57 414l199-116 199 116" stroke-width="7" opacity=".62"/>
+    <path d="M151 414h210" stroke-width="8" opacity=".72"/>
+    <path d="M174 337c-15-20-22-44-22-70 0-66 45-113 104-113s104 47 104 113c0 26-7 50-22 70h-42c17-21 26-43 26-68 0-43-27-74-66-74s-66 31-66 74c0 25 9 47 26 68z" stroke-width="0" fill="none"/>
+    <path d="M178 336c17-18 27-42 27-69 0-45 20-75 51-75s51 30 51 75c0 27 10 51 27 69" stroke-width="12"/>
+    <path d="M178 336h76m80 0h-76" stroke-width="12"/>
+    <path d="M256 192v144" stroke-width="5" opacity=".35"/>
+  </g>
+</svg>
