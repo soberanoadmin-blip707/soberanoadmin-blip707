@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">OMNEXIS monochrome symbol</title>
+  <desc id="desc">Single-color geometric pyramid enclosing an omega-shaped core.</desc>
+  <g fill="none" stroke="#F5C040" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M256 42 455 414H57Z" stroke-width="13"/>
+    <path d="M256 42v372M57 414l199-116 199 116" stroke-width="7" opacity=".62"/>
+    <path d="M178 336c17-18 27-42 27-69 0-45 20-75 51-75s51 30 51 75c0 27 10 51 27 69M178 336h76m80 0h-76"/>
+  </g>
+</svg>

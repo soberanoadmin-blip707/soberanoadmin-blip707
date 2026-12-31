@@ -1,0 +1,29 @@
+name: OMNEXIS Brand Assets
+
+on:
+  pull_request:
+    paths:
+      - "assets/brand/v1/**"
+      - "docs/brand/**"
+      - "tools/validate_brand_assets.py"
+      - ".github/workflows/brand-assets.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/brand/v1/**"
+      - "docs/brand/**"
+      - "tools/validate_brand_assets.py"
+      - ".github/workflows/brand-assets.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-brand-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Validate canonical brand assets
+        run: python3 tools/validate_brand_assets.py
